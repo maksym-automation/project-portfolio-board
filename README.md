@@ -1,5 +1,7 @@
 # Project board: internal portfolio tool for an IT department
 
+**English** · [Українська](README.uk.md)
+
 A web tool for an IT department that runs a dozen internal projects at once: new systems, modules for existing ones,
 upgrades and support. On one screen you see the stage of each project, who works on it and what is stuck and why.
 The tool also builds the weekly and monthly reports.
